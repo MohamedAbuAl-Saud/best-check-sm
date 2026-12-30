@@ -97,3 +97,12 @@ npm start
 
 ---
 **Bestie Check SM** — ©Mohamed Abu AlSaud & Sama
+
+## Author
+
+Mohamed Abu Al-Saud Izzat
+Telegram: @A_Y_TR
+
+## Copyright
+
+© 2026 Mohamed Abu Al-Saud Izzat. All rights reserved.
