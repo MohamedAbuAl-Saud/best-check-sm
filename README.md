@@ -1,6 +1,32 @@
-# Bestie Check SM (بيستي تشيك SM)
+# Best Check SM (بيست تشيك SM)
 
 منصة اجتماعية وتفاعلية ممتعة لاختبارات الصداقة، تتيح للمستخدم إنشاء اختبار شخصي عن نفسه يتكون من 20 سؤالاً، ومشاركته مع أصدقائه لاكتشاف مدى معرفتهم به من خلال إجاباتهم ودرجاتهم وترتيبهم في لوحة المتصدرين.
+
+---
+
+## 📸 لقطات من التطبيق (شغال فعلاً)
+
+كل الصور دي متاخدة من تشغيل حقيقي للتطبيق: اختبار فيه 5 أسئلة، مشاركة، نتيجة، ولوحة متصدرين.
+
+**الصفحة الرئيسية:**
+
+![Best Check SM home](docs/screenshots/01-home.png)
+
+**صفحة الاختبار قبل البدء:**
+
+![Quiz page](docs/screenshots/02-quiz-page.png)
+
+**سؤال من الاختبار:**
+
+![Question](docs/screenshots/03-question.png)
+
+**صفحة النتيجة:**
+
+![Result](docs/screenshots/04-result.png)
+
+**لوحة المتصدرين:**
+
+![Leaderboard](docs/screenshots/05-leaderboard.png)
 
 **حقوق التطوير والملكية:**
 `©Mohamed Abu AlSaud & Sama`
@@ -96,7 +122,7 @@ npm start
 3. **صلاحيات الإدارة:** لكل اختبار رمز إدارة عشوائي يتم تخزين تجزئته التشفيرية (Hash) فقط على الخادم، ولا يمكن لأي شخص حذف الاختبار أو استعراض نتائجه الخاصة بدون الرمز الصحيح.
 
 ---
-**Bestie Check SM** — ©Mohamed Abu AlSaud & Sama
+**Best Check SM** — ©Mohamed Abu AlSaud & Sama
 
 ## Author
 
